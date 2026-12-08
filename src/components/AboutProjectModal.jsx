@@ -107,7 +107,7 @@ export default function AboutProjectModal() {
                   <span>GitHub</span>
                 </a>
                 <a
-                  href="https://www.linkedin.com/in/lakshya-bhardwaj-804437289"
+                  href="https://www.linkedin.com/in/lakshya-804437289"
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-lg border border-slate-200 dark:border-obsidian-700 hover:border-emerald-500/50 text-slate-700 dark:text-slate-200 transition-colors"

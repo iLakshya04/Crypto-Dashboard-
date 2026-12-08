@@ -27,7 +27,7 @@ export default function Footer() {
             GitHub
           </a>
           <a
-            href="https://www.linkedin.com/in/lakshya-bhardwaj-804437289"
+            href="https://www.linkedin.com/in/lakshya-804437289"
             target="_blank"
             rel="noreferrer"
             className="hover:text-slate-900 dark:hover:text-slate-100 transition-colors"
